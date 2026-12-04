@@ -919,7 +919,6 @@ body.menu-open {
     opacity: 0.8;
   }
 
-  /* Canvas Nav Option: Background color stretches fully to left & right edges, with 28px top/bottom padding */
   .desktop-nav-links .nav-link.nav-link-canvas {
     height: auto !important;
     min-height: unset !important;
@@ -929,7 +928,6 @@ body.menu-open {
     max-width: 100vw;
     background-color: #000000;
     padding: 28px 0 !important;
-    margin: 0;
     box-sizing: border-box;
     display: flex;
     align-items: center;
